@@ -320,7 +320,7 @@ def g9_top_codigos(df_n):
 
 def g10_nc_area(df_n):
     resumo = df_n.groupby("area_nc").agg(total=("codigo_nc", "count")).reset_index()
-    resumo = resumo.assign(cap_int=resumo["capitulo_nc"].astype(int)).sort_values("cap_int")
+    resumo = resumo.assign(cap_int=resumo["area_nc"].astype(int)).sort_values("cap_int")
     fig = px.bar(
         resumo, x="area_nc", y="total", color="total", color_continuous_scale="Greens",
         labels={"area_nc": "Área", "total": "NCs"}, text="total",
