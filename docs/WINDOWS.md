@@ -50,7 +50,7 @@ Deve mostrar `Python 3.12.x`.
 
 ```powershell
 cd C:\Users\<seu-usuario>
-git clone https://github.com/beaverbit/dados_cco.git
+git clone https://github.com/ojhonatanls/dados_cco.git
 cd dados_cco
 ```
 
