@@ -78,7 +78,7 @@ dados_cco/
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/beaverbit/dados_cco.git
+git clone https://github.com/ojhonatanls/dados_cco.git
 cd dados_cco
 ```
 
